@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles for the landing page */
+.homepage_bg {
+  background-image: url('./assets/Images/bghome.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.code-border {
+  border: 2px solid #2C333F;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+}
+
+/* Swiper custom styles */
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Review Swiper Styles */
+.review-swiper {
+  padding: 20px 0;
+}
+
+.review-swiper .swiper-slide {
+  height: auto;
+  display: flex;
+  align-items: stretch;
+}
+
+.review-swiper .swiper-slide > div {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Custom scrollbar for review cards */
+.review-swiper::-webkit-scrollbar {
+  height: 4px;
+}
+
+.review-swiper::-webkit-scrollbar-track {
+  background: #2C333F;
+  border-radius: 2px;
+}
+
+.review-swiper::-webkit-scrollbar-thumb {
+  background: #ffd700;
+  border-radius: 2px;
+}
+
+.review-swiper::-webkit-scrollbar-thumb:hover {
+  background: #ffed4e;
+}
